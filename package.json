@@ -1,0 +1,24 @@
+{
+  "name": "codestat",
+  "version": "1.0.0",
+  "description": "Lines of code by language — zero-dep Node.js alternative to cloc/tokei, works on Windows",
+  "bin": {
+    "codestat": "./bin/codestat.js"
+  },
+  "keywords": [
+    "lines-of-code",
+    "loc",
+    "cloc",
+    "statistics",
+    "cli",
+    "developer-tools",
+    "code-analysis"
+  ],
+  "author": "Rushabh Shah",
+  "license": "MIT",
+  "engines": { "node": ">=14" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rushabh5000/codestat"
+  }
+}
