@@ -245,12 +245,12 @@ console.log(dim('  ' + '─'.repeat(nameW + 60)));
 for (const r of rows) {
   const pct = totCode > 0 ? r.code / totCode : 0;
   console.log(
-    `  ${r.name.padEnd(nameW)}  ${dim(String(r.files).padStart(6))}  ${String(r.code).padStart(9)}  ${dim(String(r.comments).padStart(9))}  ${dim(String(r.blank).padStart(7))}  ${dim(String(r.total).padStart(9))}  ${bar(pct)}`,
+    `  ${r.name.padEnd(nameW)}  ${dim(r.files.toLocaleString('en-US').padStart(6))}  ${r.code.toLocaleString('en-US').padStart(9)}  ${dim(r.comments.toLocaleString('en-US').padStart(9))}  ${dim(r.blank.toLocaleString('en-US').padStart(7))}  ${dim(r.total.toLocaleString('en-US').padStart(9))}  ${bar(pct)}`,
   );
 }
 
 console.log(dim('  ' + '─'.repeat(nameW + 60)));
 console.log(
-  `  ${bold('TOTAL'.padEnd(nameW))}  ${dim(String(totFiles).padStart(6))}  ${bold(String(totCode).padStart(9))}  ${dim(String(totComments).padStart(9))}  ${dim(String(totBlank).padStart(7))}  ${dim(String(totTotal).padStart(9))}`,
+  `  ${bold('TOTAL'.padEnd(nameW))}  ${dim(totFiles.toLocaleString('en-US').padStart(6))}  ${bold(totCode.toLocaleString('en-US').padStart(9))}  ${dim(totComments.toLocaleString('en-US').padStart(9))}  ${dim(totBlank.toLocaleString('en-US').padStart(7))}  ${dim(totTotal.toLocaleString('en-US').padStart(9))}`,
 );
 console.log(dim(`\n  ${rows.length} language(s) · skipped: node_modules, dist, build, .git\n`));
