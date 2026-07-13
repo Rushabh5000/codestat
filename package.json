@@ -12,11 +12,23 @@
     "statistics",
     "cli",
     "developer-tools",
-    "code-analysis"
+    "code-analysis",
+    "lines of code",
+    "loc counter",
+    "cloc alternative",
+    "tokei alternative",
+    "scc alternative",
+    "code statistics",
+    "count lines",
+    "sloc",
+    "zero dependencies",
+    "cross-platform"
   ],
   "author": "Rushabh Shah",
   "license": "MIT",
-  "engines": { "node": ">=14" },
+  "engines": {
+    "node": ">=14"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/Rushabh5000/codestat"

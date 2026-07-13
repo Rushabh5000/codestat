@@ -1,5 +1,8 @@
 # codestat
 
+![Zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen) ![Node](https://img.shields.io/badge/node-%3E%3D14-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
+
+
 Lines of code by language — zero-dependency Node.js alternative to `cloc`, `tokei`, and `scc`.
 
 Counts code lines, comment lines, and blank lines per language. Works on Windows, Mac, and Linux with a single `npx codestat`.
@@ -110,3 +113,19 @@ codestat --json
 ## License
 
 MIT
+
+---
+
+## Keywords
+
+`lines of code` · `loc counter` · `cloc alternative` · `tokei alternative` · `scc alternative` · `code statistics` · `count lines` · `sloc` · `zero dependencies` · `cross-platform`
+
+---
+
+<div align="center">
+
+**Built to solve, shared to help — Rushabh Shah 🛠️✨**
+
+<sub>One of 40+ zero-dependency developer CLI tools — no <code>node_modules</code>, ever.</sub>
+
+</div>
