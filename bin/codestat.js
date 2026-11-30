@@ -4,7 +4,7 @@
 const fs   = require('fs');
 const path = require('path');
 
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 
 // ─── Language definitions ─────────────────────────────────────────────────────
 // Each entry: extensions[], name, lineComment, blockCommentStart, blockCommentEnd
@@ -156,8 +156,13 @@ function bar(pct, width = 16) {
 
 // ─── CLI ──────────────────────────────────────────────────────────────────────
 const args       = process.argv.slice(2);
+const VALUE_FLAGS = new Set(['--sort']);
 const flags      = new Set(args.filter(a => a.startsWith('-')));
-const positional = args.filter(a => !a.startsWith('-'));
+const positional = [];
+for (let i = 0; i < args.length; i++) {
+  if (args[i].startsWith('-')) { if (VALUE_FLAGS.has(args[i])) i++; }
+  else positional.push(args[i]);
+}
 
 if (flags.has('--version') || flags.has('-v')) {
   console.log(`codestat v${VERSION}`); process.exit(0);

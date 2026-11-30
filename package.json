@@ -1,7 +1,7 @@
 {
   "name": "@lowdep/codestat",
-  "version": "1.0.1",
-  "description": "Lines of code by language — zero-dep Node.js alternative to cloc/tokei, works on Windows",
+  "version": "1.0.2",
+  "description": "Lines of code by language â€” zero-dep Node.js alternative to cloc/tokei, works on Windows",
   "bin": {
     "codestat": "bin/codestat.js"
   },
